@@ -15,6 +15,7 @@
 
 3. Create aasdk_build directory at the same level as aasdk dir
 > $ mkdir aasdk_build
+
 > $ cd aasdk_build
 
 4. Generate cmake files
