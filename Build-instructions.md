@@ -11,6 +11,8 @@
 > $ sudo apt-get install -y libboost-all-dev libusb-1.0.0-dev libssl-dev cmake libprotobuf-dev protobuf-c-compiler protobuf-compiler 
 
 2. Clone aasdk repository
+> $ cd
+
 > $ git clone -b master https://github.com/f1xpl/aasdk.git
 
 3. Create aasdk_build directory at the same level as aasdk dir
